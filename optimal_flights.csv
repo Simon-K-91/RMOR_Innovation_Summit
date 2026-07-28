@@ -1,4 +1,4 @@
-leg,passengers,capacity,load_factor_pct
+leg,total_pax,capacity,load_factor_pct
 DEN-DFW,53.0,150,35.3
 DEN-PHX,0.0,150,0.0
 DEN-CLT,64.0,150,42.7
